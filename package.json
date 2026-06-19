@@ -1,0 +1,67 @@
+{
+  "name": "yougile-mcp",
+  "version": "0.1.0",
+  "description": "Production-grade Model Context Protocol (MCP) server for YouGile — full API coverage with tools, resources and prompts.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "yougile",
+    "ai",
+    "llm",
+    "claude",
+    "project-management",
+    "kanban"
+  ],
+  "license": "MIT",
+  "author": "Ivan Tereshin <i.s.tereshin1992@gmail.com> (https://github.com/IvanTereshin)",
+  "homepage": "https://github.com/IvanTereshin/yougile-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IvanTereshin/yougile-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/IvanTereshin/yougile-mcp/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "yougile-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.10.2",
+    "@vitest/coverage-v8": "^2.1.8",
+    "eslint": "^9.17.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.4.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.1",
+    "vitest": "^2.1.8"
+  }
+}
